@@ -1,0 +1,19 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "tparquet-core"
+version = "1.0.0"
+description = "The PCODEC Parquet compression codec payload (spec/FORMAT.md)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["parquet", "pcodec", "compression", "codec"]
+categories = ["compression", "encoding"]
+
+[dependencies]
+pco.workspace = true
+zstd.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
